@@ -60,10 +60,9 @@ Physical orders close 15 days before the holiday ([`config/holidays.js`](../conf
 
 The 15 days is a cautious guess: 7–11 days for Gelato, plus review and buffer. Only a real Gelato test order can shorten it.
 
-**What I'd do with the time left (for you and Nick to decide):**
-- Treat **digital ($19)** as the main Christmas product. It needs only items 1–3 above, and it can sell until 24 Dec.
-- Treat **framed** as the Orthodox Christmas and Valentine's product.
-- Getting framed orders in by 10 Dec would need the Stripe, AI and Turnstile items done this week, plus one Gelato test order.
+**Nick, 1 Dec:** we probably won't catch the Christmas season this year, but we still launch. So the aim is a clean launch rather than a holiday rush:
+- Clear the three blockers, run the test purchase, and open the **digital portrait ($19)** first. It can still sell for Christmas, until 24 Dec, if it's ready.
+- Run one Gelato test order to get real delivery times, then open **framed** prints, aiming at Orthodox Christmas if ready by 23 Dec, otherwise Valentine's (order-by 30 Jan) and Mother's Day.
 
 ## 4. First hour: check what's changed since October
 
@@ -72,6 +71,10 @@ The 15 days is a cautious guess: 7–11 days for Gelato, plus review and buffer.
 3. Open https://legacyportrait.pages.dev/api/config. It shows live or test, the Turnstile site key and the next order-by dates.
 4. Make one portrait on your phone, from upload to approval. If the draft comes back as a labelled sample, the AI keys still aren't working.
 5. Run `npm test` locally (see the README for the `wrangler pages dev` setup and its gotchas).
+
+## Security note
+
+A Gelato API key was sent by email on 25 Oct. Treat it as exposed: create a new key in Gelato, delete the old one, and store the new one only as a Cloudflare setting (`GELATO_API_KEY`). The October handoff also says to delete the Gelato key held by the AnythingMCP trial. Never send keys by email or chat.
 
 ## 5. Who decides what
 
@@ -107,4 +110,4 @@ The 15 days is a cautious guess: 7–11 days for Gelato, plus review and buffer.
 1. Who is the seller of record on receipts, Stratfield Partners LLC or The Legacy Press? The current default is Stratfield Partners LLC.
 2. Is the US the only shipping market? The current default is yes.
 3. Can a real family story be shown as the sample portrait? The repo's sample, Elias Haddad, is treated as real until he says otherwise.
-4. Should digital be the Christmas push, with framed held back for Orthodox Christmas and Valentine's (section 3)?
+4. The launch date, now that Christmas is unlikely (section 3).
