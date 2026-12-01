@@ -2,6 +2,8 @@
 
 A web app where a customer uploads 1–3 photos of an ancestor and answers a short questionnaire. An AI drafts a newspaper-style profile; the customer edits and approves it; it is sold as a **digital download** or a **framed print** fulfilled by **Gelato**. Target: the 2026 holiday season.
 
+> **Taking this over? Start with [`docs/YARA_HANDOVER.md`](docs/YARA_HANDOVER.md)** (1 Dec 2026: Yara leads from here).
+>
 > Status (2026-11-03): deployed to production with `LIVE_MODE` on, but it cannot take a real order yet. The code for checkout, orders, admin, Gelato fulfillment, follow-up emails and data retention is built and tested. What is missing is mostly keys and decisions. See [`docs/GO_LIVE_CHECKLIST.md`](docs/GO_LIVE_CHECKLIST.md) for the list and the holiday order-by dates. [`docs/LAUNCH_LOG.md`](docs/LAUNCH_LOG.md) is the running record of what was done, verified and blocked, and [`docs/MASTER_PROMPT_v4.md`](docs/MASTER_PROMPT_v4.md) is the plan.
 >
 > Operating systems: monetization (`cash/`) and social (`social/`) kits are installed. See `CLAUDE.md`.
