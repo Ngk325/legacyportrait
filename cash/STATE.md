@@ -1,5 +1,5 @@
 # STATE.md
-_Last updated: 2026-11-03 by Claude. Facts come from docs/LAUNCH_LOG.md (last entry Oct 25). Re-verify anything marked (check) before acting._
+_Last updated: 2026-12-01 by Claude (handover to Yara, see docs/YARA_HANDOVER.md; no product work since 2026-11-03). Earlier: 2026-11-03. Facts come from docs/LAUNCH_LOG.md (last entry Oct 25). Re-verify anything marked (check) before acting._
 
 ## Phase
 Current phase: 0 · Phase 3 gate (test-mode end to end + terms review): NOT PASSED
@@ -15,6 +15,7 @@ Paying customers: 0 · Cash collected (last 7d): $0 · MRR: n/a · First-10 prog
 | Framed print 11x14 assembled | $124 | deployed, checkout blocked; fulfillment manual | n/a | 0 |
 
 ## Done since last update
+- 2026-12-01: kits PR #5 merged to main; docs/YARA_HANDOVER.md written; Yara takes over the project.
 - Kits installed on a branch. cash/VENTURE.md filled from the repo.
 - docs/GO_LIVE_CHECKLIST.md written with the physical order-by dates.
 
@@ -36,7 +37,7 @@ Paying customers: 0 · Cash collected (last 7d): $0 · MRR: n/a · First-10 prog
 - 2026-11-03 — installed kit files on branch kits/install-otc-soc — no payment objects touched
 
 ## Open risks
-- Holiday window: the Thanksgiving physical cutoff is Nov 11. Christmas is Dec 10. Each day of delay shrinks the physical market.
+- Holiday window (as of Dec 1): Thanksgiving and Hanukkah cutoffs have passed. Christmas physical order-by is Dec 10, digital Dec 24; Orthodox Christmas physical Dec 23. Proposed: digital is the Christmas product, framed for Orthodox Christmas and Valentine's (owner to decide).
 - AI drafts have never been tested with a real key at scale, and the fact validator depends on it.
 - The Stripe account is shared with other Stratfield products. The webhook already ignores other products' events; keep it that way.
 
