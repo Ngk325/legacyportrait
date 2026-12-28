@@ -3,37 +3,22 @@
 # The create page also needs 'unsafe-eval': the self-hosted HEIC converter (heic2any, emscripten asm.js) evaluates code.
 # Our own code never evals. Swapping to a WebAssembly HEIC decoder would let this become 'wasm-unsafe-eval'.
 /*
+  X-Robots-Tag: noindex, nofollow
   Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src 'self' https://challenges.cloudflare.com; worker-src 'self' blob:; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
 /create.html
-  X-Robots-Tag: noindex
   ! Content-Security-Policy
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-eval' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src 'self' https://challenges.cloudflare.com; worker-src 'self' blob:; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'
 
 /create
-  X-Robots-Tag: noindex
   ! Content-Security-Policy
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-eval' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src 'self' https://challenges.cloudflare.com; worker-src 'self' blob:; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'
 
-/template/*
-  X-Robots-Tag: noindex
-
-/preview
-  X-Robots-Tag: noindex
-
-/keep
-  X-Robots-Tag: noindex
-
-/thanks
-  X-Robots-Tag: noindex
-
 /admin
-  X-Robots-Tag: noindex, nofollow
   Cache-Control: no-store
 
 /admin.html
-  X-Robots-Tag: noindex, nofollow
   Cache-Control: no-store
